@@ -120,9 +120,12 @@ RESULT: PASS
 
 ### Waveforms
 
-`<add screenshot: EPWave overview showing tx_data, tx_line, rx_data, rx_valid>`
+<img width="1848" height="731" alt="Screenshot 2026-12-12 230129" src="https://github.com/user-attachments/assets/4fe6a226-c00e-4c8f-8d9f-54d9042ebcaf" />
 
-`<add screenshot: single frame zoomed in, with start bit, D0-D7 and stop bit labeled>`
+<img width="1887" height="787" alt="Screenshot 2026-12-12 231852" src="https://github.com/user-attachments/assets/dc141e2b-03e7-435b-acb9-d49ccb5c762b" />
+
+
+
 
 ## Design notes
 - The RX input goes through a 2-flop synchronizer because the serial line is asynchronous to the receiver clock.
@@ -141,4 +144,4 @@ RESULT: PASS
 Icarus Verilog 12, GTKWave / EPWave, EDA Playground
 
 ## Author
-`<your name>`, `<college / year>`
+`<D.Prajith Kumar Reddy>`, `<RUAS / 4th>`
