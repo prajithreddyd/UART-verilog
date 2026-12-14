@@ -2,7 +2,7 @@
 
 A parameterized 8N1 UART transmitter and receiver written in synthesizable Verilog, verified in simulation with a self-checking loopback testbench (Icarus Verilog / EDA Playground).
 
-**Live demo (EDA Playground):** `<paste your saved EDA Playground link here>`
+
 
 ## Features
 - 8N1 frame format: 1 start bit, 8 data bits (LSB first), no parity, 1 stop bit
